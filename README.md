@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Cameron Finn
 
-<!--
-**cameronf2901/Cameronf2901** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year BSc (Hons) Computing student at the National College of Ireland in Dublin, seeking a software development or data-related placement beginning in January or February 2027.
 
-Here are some ideas to get you started:
+I'm particularly interested in software development, data, networking and Linux, and in building practical tools that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- Developing my skills in Python, SQL, networking and Linux
+- Building and documenting practical software projects
+- Preparing for a January/February 2027 placement
+
+## Projects
+
+### [FairShare](https://github.com/Cameronf2901/fairshare)
+
+A collaborative AI hackathon prototype based on my original concept for distributing workload by skills, availability and capacity. Developed with Lovable and Claude using React, TypeScript, Vite and Tailwind CSS. FairShare is a prototype rather than a fully fledged application.
+
+### [Secure File Transfer with Encryption](https://github.com/SoakedInPlasma/file-transfer-encryption)
+
+A collaborative Java project for transferring files securely using encryption, with a Swing graphical interface.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/cameron-finn-14372533a)
