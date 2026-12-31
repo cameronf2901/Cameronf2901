@@ -27,7 +27,7 @@ FairShare was created collaboratively by our team during an AI hackathon. We dev
 ### [Secure File Transfer with Encryption](https://github.com/SoakedInPlasma/file-transfer-encryption)
 
 
-A collaborative Java project for transferring files securely using encryption, with a Swing graphical interface.
+A collaborative Java secure file transfer project using RSA/AES encryption with Spring Boot and GlassFish, including authentication, REST endpoints and file downloads. I contributed to frontend development and frontend/backend integration, and helped diagnose an RSA transformation error from the GlassFish logs, communicating it to the team and helping fix it.
 
 
 ## Connect
